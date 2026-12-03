@@ -33,6 +33,7 @@ My LeetCode solutions in Java and SQL, documenting my journey in Data Structures
 | [0867-transpose-matrix](https://github.com/ArjunMali2006/Leetcode/tree/master/0867-transpose-matrix) |
 | [1207-unique-number-of-occurrences](https://github.com/ArjunMali2006/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1929-concatenation-of-array](https://github.com/ArjunMali2006/Leetcode/tree/master/1929-concatenation-of-array) |
+| [2942-find-words-containing-character](https://github.com/ArjunMali2006/Leetcode/tree/master/2942-find-words-containing-character) |
 ## Binary Search
 |  |
 | ------- |
@@ -110,6 +111,7 @@ My LeetCode solutions in Java and SQL, documenting my journey in Data Structures
 | [1071-greatest-common-divisor-of-strings](https://github.com/ArjunMali2006/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/ArjunMali2006/Leetcode/tree/master/1768-merge-strings-alternately) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ArjunMali2006/Leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2942-find-words-containing-character](https://github.com/ArjunMali2006/Leetcode/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/ArjunMali2006/Leetcode/tree/master/3110-score-of-a-string) |
 ## Two Pointers
 |  |

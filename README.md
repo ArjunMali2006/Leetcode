@@ -33,6 +33,7 @@ My LeetCode solutions in Java and SQL, documenting my journey in Data Structures
 | [0867-transpose-matrix](https://github.com/ArjunMali2006/Leetcode/tree/master/0867-transpose-matrix) |
 | [1207-unique-number-of-occurrences](https://github.com/ArjunMali2006/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1929-concatenation-of-array](https://github.com/ArjunMali2006/Leetcode/tree/master/1929-concatenation-of-array) |
+| [2798-number-of-employees-who-met-the-target](https://github.com/ArjunMali2006/Leetcode/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2942-find-words-containing-character](https://github.com/ArjunMali2006/Leetcode/tree/master/2942-find-words-containing-character) |
 ## Binary Search
 |  |

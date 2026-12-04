@@ -55,6 +55,7 @@ My LeetCode solutions in Java and SQL, documenting my journey in Data Structures
 | [2413-smallest-even-multiple](https://github.com/ArjunMali2006/Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/ArjunMali2006/Leetcode/tree/master/2469-convert-the-temperature) |
 | [2651-calculate-delayed-arrival-time](https://github.com/ArjunMali2006/Leetcode/tree/master/2651-calculate-delayed-arrival-time) |
+| [3280-convert-date-to-binary](https://github.com/ArjunMali2006/Leetcode/tree/master/3280-convert-date-to-binary) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/ArjunMali2006/Leetcode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 ## Dynamic Programming
 |  |
@@ -114,6 +115,7 @@ My LeetCode solutions in Java and SQL, documenting my journey in Data Structures
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ArjunMali2006/Leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2942-find-words-containing-character](https://github.com/ArjunMali2006/Leetcode/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/ArjunMali2006/Leetcode/tree/master/3110-score-of-a-string) |
+| [3280-convert-date-to-binary](https://github.com/ArjunMali2006/Leetcode/tree/master/3280-convert-date-to-binary) |
 ## Two Pointers
 |  |
 | ------- |

@@ -180,10 +180,12 @@ My LeetCode solutions in Java and SQL, documenting my journey in Data Structures
 ## Tree
 |  |
 | ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/ArjunMali2006/Leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/ArjunMali2006/Leetcode/tree/master/2236-root-equals-sum-of-children) |
 ## Binary Tree
 |  |
 | ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/ArjunMali2006/Leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/ArjunMali2006/Leetcode/tree/master/2236-root-equals-sum-of-children) |
 ## Number Theory
 |  |
@@ -252,4 +254,8 @@ My LeetCode solutions in Java and SQL, documenting my journey in Data Structures
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/ArjunMali2006/Leetcode/tree/master/0229-majority-element-ii) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/ArjunMali2006/Leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 <!---LeetCode Topics End-->

@@ -104,6 +104,7 @@ My LeetCode solutions in Java and SQL, documenting my journey in Data Structures
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ArjunMali2006/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/ArjunMali2006/Leetcode/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ArjunMali2006/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0242-valid-anagram](https://github.com/ArjunMali2006/Leetcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/ArjunMali2006/Leetcode/tree/master/0290-word-pattern) |
@@ -201,6 +202,7 @@ My LeetCode solutions in Java and SQL, documenting my journey in Data Structures
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/ArjunMali2006/Leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/ArjunMali2006/Leetcode/tree/master/0042-trapping-rain-water) |
 ## Monotonic Stack
 |  |
@@ -261,4 +263,8 @@ My LeetCode solutions in Java and SQL, documenting my journey in Data Structures
 |  |
 | ------- |
 | [0701-insert-into-a-binary-search-tree](https://github.com/ArjunMali2006/Leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/ArjunMali2006/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
